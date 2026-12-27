@@ -1,0 +1,619 @@
+/* ==============================================================================
+ * AUPA DEPT. RESEARCH, LECTURES & SCHOLAR SUPPORT HUB
+ * Directly addresses AUPA Alumni & Faculty discussions:
+ *   1. Non-stipendiary Ph.D. Scholar CSR & Book Support Fund
+ *   2. Shared Research Facilities (IITM, Sathyabama, Madras Univ., CSIR) & VC Dossier
+ *   3. Exhaustive DFT Lecture Series, Research Orientation & Internships
+ *   4. 2nd-Year M.Sc. CSIR-NET / GATE / JRF Stipend Prep & Alumni Coaching
+ * ============================================================================== */
+
+.research-hub-section {
+  padding: 2.5rem 0 4rem;
+  position: relative;
+}
+
+/* Executive Hero Toolbar */
+.rh-hero-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+  border: 1.5px solid #bae6fd;
+  border-radius: 18px;
+  padding: 1.15rem 1.35rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 8px 24px rgba(14, 116, 144, 0.08);
+}
+
+.rh-toolbar-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.rh-stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.81rem;
+  font-weight: 700;
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+.rh-stat-pill.pill-teal {
+  background: #ecfeff;
+  color: #0e7490;
+  border-color: #a5f3fc;
+}
+
+.rh-stat-pill.pill-emerald {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+
+.rh-stat-pill.pill-indigo {
+  background: #eef2ff;
+  color: #4338ca;
+  border-color: #c7d2fe;
+}
+
+.rh-stat-pill.pill-amber {
+  background: #fffbeb;
+  color: #b45309;
+  border-color: #fde68a;
+}
+
+.rh-toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.btn-rh-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.05rem;
+  border-radius: 12px;
+  border: 1.5px solid #16a34a;
+  background: #16a34a;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+  transition: transform 0.16s ease, background 0.16s ease;
+}
+
+.btn-rh-whatsapp:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+}
+
+.btn-rh-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1rem;
+  border-radius: 12px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 0.84rem;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+
+.btn-rh-copy:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+/* 4-Pillar Sub-Navigation Tabs */
+.rh-tabs-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin-bottom: 1.5rem;
+}
+
+.rh-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  border: 1.5px solid #e2e8f0;
+  background: #ffffff;
+  color: #334155;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.rh-tab-btn:hover {
+  border-color: #93c5fd;
+  transform: translateY(-1px);
+}
+
+.rh-tab-btn.active {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  color: #ffffff;
+  border-color: #1e3a8a;
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.22);
+}
+
+.rh-tab-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.rh-tab-btn.active .rh-tab-icon {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fbbf24;
+}
+
+.rh-tab-label {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.rh-tab-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.rh-tab-sub {
+  font-size: 0.72rem;
+  opacity: 0.8;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Context Callout Card */
+.rh-context-banner {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1.5px solid #fde68a;
+  border-left: 5px solid #d97706;
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.35rem;
+  color: #78350f;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.rh-context-banner.theme-teal {
+  background: linear-gradient(135deg, #ecfeff 0%, #cffafe 100%);
+  border-color: #a5f3fc;
+  border-left-color: #0891b2;
+  color: #164e63;
+}
+
+.rh-context-banner.theme-indigo {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  border-color: #c7d2fe;
+  border-left-color: #4f46e5;
+  color: #312e81;
+}
+
+.rh-context-banner.theme-emerald {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border-color: #a7f3d0;
+  border-left-color: #059669;
+  color: #064e3b;
+}
+
+/* Split Panel Layout */
+.rh-split-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.35fr;
+  gap: 1.35rem;
+  align-items: start;
+}
+
+.rh-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.rh-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.rh-card-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Forms */
+.rh-form-group {
+  margin-bottom: 0.85rem;
+}
+
+.rh-form-group label {
+  display: block;
+  font-size: 0.81rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.35rem;
+}
+
+.rh-form-control {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-family: inherit;
+  color: #0f172a;
+  background: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rh-form-control:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.rh-form-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.btn-rh-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.68rem 1.25rem;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-rh-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.32);
+}
+
+/* Feed Cards */
+.rh-feed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.rh-item-card {
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.rh-item-card:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.rh-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.rh-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.rh-badge.badge-emerald { background: #dcfce7; color: #166534; }
+.rh-badge.badge-amber { background: #fef3c7; color: #92400e; }
+.rh-badge.badge-indigo { background: #e0e7ff; color: #3730a3; }
+.rh-badge.badge-teal { background: #cffafe; color: #155e75; }
+
+.rh-item-title {
+  margin: 0 0 0.3rem 0;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.rh-item-meta {
+  font-size: 0.78rem;
+  color: #475569;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.rh-item-desc {
+  margin: 0 0 0.65rem 0;
+  font-size: 0.86rem;
+  color: #334155;
+  line-height: 1.55;
+}
+
+.rh-item-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.btn-rh-mini {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.36rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.btn-rh-mini:hover {
+  background: #eff6ff;
+  border-color: #3b82f6;
+  color: #1d4ed8;
+}
+
+.btn-rh-mini.is-active {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #ffffff;
+}
+
+/* Partner Facility Cards */
+.rh-facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.95rem;
+  margin-bottom: 1.35rem;
+}
+
+.rh-facility-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
+.rh-facility-card h4 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.rh-tags-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.rh-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.18rem 0.5rem;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+/* VC Representation Dossier Box */
+.rh-vc-dossier {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #f8fafc;
+  border-radius: 16px;
+  padding: 1.2rem 1.35rem;
+  margin-bottom: 1.35rem;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+}
+
+.rh-vc-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0.85rem 0;
+}
+
+.rh-vc-stat-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 0.65rem 0.8rem;
+}
+
+.rh-vc-stat-box small {
+  display: block;
+  font-size: 0.72rem;
+  color: #cbd5e1;
+}
+
+.rh-vc-stat-box strong {
+  font-size: 1.15rem;
+  color: #fbbf24;
+}
+
+/* CSIR-NET Syllabus Checklist */
+.rh-syllabus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.rh-topic-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.72rem 0.85rem;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.rh-topic-check.is-done {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+}
+
+.rh-topic-check input {
+  margin-top: 3px;
+  accent-color: #059669;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Alumni GATE Material Repository Card */
+.rh-gate-pack-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+  border-color: #bae6fd;
+}
+
+.rh-gate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 0.75rem;
+}
+
+.rh-gate-subcard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.8rem 0.95rem;
+  background: #ffffff;
+  border: 1.5px solid #dbeafe;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #0f172a;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rh-gate-subcard:hover {
+  transform: translateY(-2px);
+  border-color: #3b82f6;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.1);
+}
+
+.rh-gate-subcard-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #1e3a8a;
+}
+
+.rh-gate-subcard p {
+  margin: 0;
+  font-size: 0.76rem;
+  color: #475569;
+  line-height: 1.45;
+}
+
+/* Bottom Job Forwarding Bridge */
+.rh-jobs-bridge {
+  margin-top: 1.5rem;
+  background: linear-gradient(135deg, #eef2ff 0%, #eff6ff 100%);
+  border: 1.5px solid #c7d2fe;
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media (max-width: 960px) {
+  .rh-tabs-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .rh-split-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .rh-tabs-bar {
+    grid-template-columns: 1fr;
+  }
+  .rh-form-row-2,
+  .rh-vc-stats-row {
+    grid-template-columns: 1fr;
+  }
+}

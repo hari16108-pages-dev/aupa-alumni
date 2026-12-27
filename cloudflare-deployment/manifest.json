@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest-combined.json",
+  "id": "aupa-alumni-network-ceg",
+  "name": "AUPA Alumni Network | Department of Physics, CEG",
+  "short_name": "AUPA Alumni",
+  "description": "Official Alumni Portal of Anna University Physics Association (AUPA), Department of Physics, College of Engineering Guindy (CEG), Anna University, Chennai. Patronage: Prof. Dr. R. Asokamani.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "community",
+    "social"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Register as Alumni",
+      "short_name": "Register",
+      "description": "Fill alumni registration form",
+      "url": "./index.html#register-section",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Alumni Directory",
+      "short_name": "Directory",
+      "description": "Browse all CEG Physics graduates",
+      "url": "./index.html#directory",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Chronicle of Batches",
+      "short_name": "Batches",
+      "description": "Explore batch history 1975 to 2026",
+      "url": "./index.html#batches",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Prof. Asokamani's Letter",
+      "short_name": "Patron Letter",
+      "description": "Read the welcome letter from our Patron",
+      "url": "./index.html#patron",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "og-preview.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "AUPA Alumni Network — Department of Physics, CEG Anna University"
+    },
+    {
+      "src": "og-preview-square.png",
+      "sizes": "600x600",
+      "type": "image/png",
+      "label": "AUPA Alumni Network Portal Preview"
+    }
+  ],
+  "prefer_related_applications": false
+}

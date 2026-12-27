@@ -1,0 +1,8 @@
+# Redundant archives, heavy vendor libs & OS metadata
+cloudflare-deployment.zip
+dist/
+StorePackage/libs/
+desktop.ini
+*.onetoc2
+Thumbs.db
+.DS_Store
